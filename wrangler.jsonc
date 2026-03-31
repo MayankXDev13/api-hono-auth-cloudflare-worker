@@ -13,6 +13,14 @@
 	"upload_source_maps": true,
 	"compatibility_flags": [
 		"nodejs_compat"
+	],
+	"d1_databases": [
+		{
+			"binding": "auth_hono",
+			"database_name": "auth-hono",
+			"database_id": "dbc98d89-4fd1-49fd-bafe-a9d80282bf13",
+			"remote": true
+		}
 	]
 	/**
 	 * Smart Placement
