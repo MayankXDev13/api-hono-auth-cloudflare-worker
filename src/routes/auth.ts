@@ -39,7 +39,7 @@ function parseCookie(cookieHeader: string | null | undefined, name: string): str
 async function sendEmail(resend: Resend, to: string, subject: string, html: string) {
 	try {
 		const data = await resend.emails.send({
-			from: 'noreply@yourdomain.com',
+			from: 'noreply@mayankxdev.shop',
 			to,
 			subject,
 			html,
