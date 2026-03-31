@@ -3,7 +3,7 @@ import auth from './routes/auth';
 
 const app = new Hono();
 
-app.get('/api/auth/health', (c) => {
+app.get('/', (c) => {
 	return c.json({ message: 'OK' });
 });
 
