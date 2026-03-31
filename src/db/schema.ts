@@ -13,10 +13,10 @@ export const userTable = sqliteTable('user_table', {
 	refreshToken: text('refresh_token'),
 
 	forgotPasswordToken: text('forgot_password_token'),
-	forgotPasswordTokenExpiry: int('forgot_password_token_expiry', { mode: 'timestamp' }),
+	forgotPasswordTokenExpiry: int('forgot_password_token_expiry'),
 
 	emailVerificationToken: text('email_verification_token'),
-	emailVerificationExpiry: int('email_verification_expiry', { mode: 'timestamp' }),
+	emailVerificationExpiry: int('email_verification_expiry'),
 
 	isVerified: int('is_verified', { mode: 'boolean' }).default(false),
 
