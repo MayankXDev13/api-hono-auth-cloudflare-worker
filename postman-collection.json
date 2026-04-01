@@ -21,7 +21,7 @@
       "name": "Health Check",
       "request": {
         "method": "GET",
-        "url": "{{BASE_URL}}/"
+        "url": "{{BASE_URL}}/api/health"
       }
     },
     {
